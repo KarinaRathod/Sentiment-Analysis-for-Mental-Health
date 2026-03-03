@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual Environments
+venv/
+env/
+.env
+.venv/
+
+# Streamlit specific
+.streamlit/secrets.toml
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files (Uncomment if you don't want to push the large CSV to GitHub)
+# Combined Data.csv
+# *.csv
+# *.xlsx
+
+# OS generated files
+.DS_Store
+.DS_Store?
+ehthumbs.db
+Icon?
+Thumbs.db
